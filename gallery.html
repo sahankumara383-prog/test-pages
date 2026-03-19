@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Chanuka Nadeeshan</title>
+    <meta name="description" content="View the photography portfolio of Chanuka Nadeeshan.">
+    <!-- Built CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-dark-900 text-white font-sans antialiased">
+    
+    <!-- Navbar -->
+    <div class="fixed top-4 md:top-6 left-0 right-0 z-50 px-4 flex justify-center pointer-events-none transition-all duration-300" id="navbar-wrapper">
+        <nav id="navbar" class="w-full max-w-6xl rounded-full bg-white/5 backdrop-blur-md shadow-[0_4px_30px_rgba(0,0,0,0.1)] border border-white/10 py-3 px-6 md:px-8 transition-all duration-300 pointer-events-auto relative">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="text-lg md:text-xl font-heading font-medium tracking-wide text-white">Chanuka Nadeeshan</a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-6 lg:space-x-8 items-center">
+                    <a href="index.html#home" class="nav-link text-sm font-semibold tracking-wider">HOME</a>
+                    <a href="index.html#portfolio" class="nav-link text-sm font-semibold tracking-wider">PORTFOLIO</a>
+                    <a href="gallery.html" class="nav-link active text-sm font-semibold tracking-wider">GALLERY</a>
+                    <a href="index.html#services" class="nav-link text-sm font-semibold tracking-wider">SERVICES</a>
+                    <a href="index.html#about" class="nav-link text-sm font-semibold tracking-wider">ABOUT</a>
+                    <a href="index.html#contact" class="nav-link text-sm font-semibold tracking-wider">CONTACT</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-white hover:text-brand-accent focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden absolute w-full left-0 top-[calc(100%+1rem)] rounded-2xl bg-dark-900/95 backdrop-blur-lg border border-dark-700 shadow-2xl transition-all duration-300 overflow-hidden">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center">
+                    <a href="index.html#home" class="block px-3 py-3 text-sm font-medium nav-link">HOME</a>
+                    <a href="index.html#portfolio" class="block px-3 py-3 text-sm font-medium nav-link">PORTFOLIO</a>
+                    <a href="gallery.html" class="block px-3 py-3 text-sm font-medium nav-link">GALLERY</a>
+                    <a href="index.html#services" class="block px-3 py-3 text-sm font-medium nav-link">SERVICES</a>
+                    <a href="index.html#about" class="block px-3 py-3 text-sm font-medium nav-link">ABOUT</a>
+                    <a href="index.html#contact" class="block px-3 py-3 text-sm font-medium nav-link">CONTACT</a>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Page Header -->
+    <section class="pt-32 pb-12 bg-dark-800 text-center">
+        <h1 class="text-4xl md:text-5xl font-heading font-bold mb-4">Complete Gallery</h1>
+        <p class="text-gray-400 max-w-2xl mx-auto">Explore all my latest work across different categories.</p>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-12 bg-dark-900 border-t border-dark-800 min-h-screen">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Category Filters -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12" id="gallery-filters">
+                <button class="filter-btn active px-6 py-2 rounded-full border border-brand-accent bg-brand-accent text-dark-900 font-semibold transition-all text-sm uppercase tracking-wider" data-filter="all">All</button>
+                <button class="filter-btn px-6 py-2 rounded-full border border-dark-700 hover:border-brand-accent text-white transition-all text-sm uppercase tracking-wider" data-filter="wedding">Wedding</button>
+                <button class="filter-btn px-6 py-2 rounded-full border border-dark-700 hover:border-brand-accent text-white transition-all text-sm uppercase tracking-wider" data-filter="birthday">Birthday</button>
+                <button class="filter-btn px-6 py-2 rounded-full border border-dark-700 hover:border-brand-accent text-white transition-all text-sm uppercase tracking-wider" data-filter="events">Events</button>
+                <button class="filter-btn px-6 py-2 rounded-full border border-dark-700 hover:border-brand-accent text-white transition-all text-sm uppercase tracking-wider" data-filter="portrait">Portrait</button>
+                <button class="filter-btn px-6 py-2 rounded-full border border-dark-700 hover:border-brand-accent text-white transition-all text-sm uppercase tracking-wider" data-filter="nature">Nature</button>
+            </div>
+
+            <!-- Masonry Grid -->
+            <div class="masonry-grid" id="gallery-grid">
+                <!-- Items -->
+                <div class="masonry-item gallery-item group relative overflow-hidden rounded-xl cursor-pointer" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=800&auto=format&fit=crop" loading="lazy" class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105" alt="Wedding">
+                    <div class="absolute inset-0 bg-dark-900/0 group-hover:bg-dark-900/70 transition-all duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+                        <span class="text-white text-lg font-heading tracking-widest uppercase">Wedding</span>
+                    </div>
+                </div>
+
+                <div class="masonry-item gallery-item group relative overflow-hidden rounded-xl cursor-pointer" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=800&auto=format&fit=crop" loading="lazy" class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105" alt="Portrait">
+                    <div class="absolute inset-0 bg-dark-900/0 group-hover:bg-dark-900/70 transition-all duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+                        <span class="text-white text-lg font-heading tracking-widest uppercase">Portrait</span>
+                    </div>
+                </div>
+
+                <div class="masonry-item gallery-item group relative overflow-hidden rounded-xl cursor-pointer" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1472653431158-6364773b2a56?q=80&w=800&auto=format&fit=crop" loading="lazy" class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105" alt="Nature">
+                    <div class="absolute inset-0 bg-dark-900/0 group-hover:bg-dark-900/70 transition-all duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+                        <span class="text-white text-lg font-heading tracking-widest uppercase">Nature</span>
+                    </div>
+                </div>
+
+                <div class="masonry-item gallery-item group relative overflow-hidden rounded-xl cursor-pointer" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1511527661048-7fe73d85e9a4?q=80&w=800&auto=format&fit=crop" loading="lazy" class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105" alt="Events">
+                    <div class="absolute inset-0 bg-dark-900/0 group-hover:bg-dark-900/70 transition-all duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+                        <span class="text-white text-lg font-heading tracking-widest uppercase">Events</span>
+                    </div>
+                </div>
+
+                <div class="masonry-item gallery-item group relative overflow-hidden rounded-xl cursor-pointer" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?q=80&w=800&auto=format&fit=crop" loading="lazy" class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105" alt="Wedding">
+                    <div class="absolute inset-0 bg-dark-900/0 group-hover:bg-dark-900/70 transition-all duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+                        <span class="text-white text-lg font-heading tracking-widest uppercase">Wedding</span>
+                    </div>
+                </div>
+
+                <div class="masonry-item gallery-item group relative overflow-hidden rounded-xl cursor-pointer" data-category="birthday">
+                    <img src="https://images.unsplash.com/photo-1530103862676-de8892ebe6bd?q=80&w=800&auto=format&fit=crop" loading="lazy" class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105" alt="Birthday">
+                    <div class="absolute inset-0 bg-dark-900/0 group-hover:bg-dark-900/70 transition-all duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+                        <span class="text-white text-lg font-heading tracking-widest uppercase">Birthday</span>
+                    </div>
+                </div>
+                
+                <div class="masonry-item gallery-item group relative overflow-hidden rounded-xl cursor-pointer" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=800&auto=format&fit=crop" loading="lazy" class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105" alt="Portrait">
+                    <div class="absolute inset-0 bg-dark-900/0 group-hover:bg-dark-900/70 transition-all duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+                        <span class="text-white text-lg font-heading tracking-widest uppercase">Portrait</span>
+                    </div>
+                </div>
+                
+                <div class="masonry-item gallery-item group relative overflow-hidden rounded-xl cursor-pointer" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=800&auto=format&fit=crop" loading="lazy" class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105" alt="Nature">
+                    <div class="absolute inset-0 bg-dark-900/0 group-hover:bg-dark-900/70 transition-all duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+                        <span class="text-white text-lg font-heading tracking-widest uppercase">Nature</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="fixed inset-0 z-[100] bg-dark-950/95 backdrop-blur-xl hidden flex-col items-center justify-center opacity-0 transition-opacity duration-300">
+        <button id="lightbox-close" class="absolute top-6 right-6 text-white hover:text-brand-accent text-3xl transition-colors focus:outline-none z-[101]"><i class="fas fa-times"></i></button>
+        
+        <button id="lightbox-prev" class="absolute left-4 md:left-10 top-1/2 -translate-y-1/2 text-white hover:text-brand-accent text-4xl transition-colors focus:outline-none z-[101]"><i class="fas fa-chevron-left"></i></button>
+        
+        <img id="lightbox-img" src="" alt="Fullscreen Image" class="max-w-[90vw] max-h-[85vh] object-contain rounded-lg shadow-2xl transition-transform duration-300 scale-95">
+        
+        <button id="lightbox-next" class="absolute right-4 md:right-10 top-1/2 -translate-y-1/2 text-white hover:text-brand-accent text-4xl transition-colors focus:outline-none z-[101]"><i class="fas fa-chevron-right"></i></button>
+        
+        <div id="lightbox-caption" class="absolute bottom-6 text-white font-heading tracking-widest uppercase text-lg hidden"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark-950 py-12 border-t border-dark-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+                <div class="mb-4 md:mb-0">
+                    <a href="index.html" class="text-2xl font-heading font-bold tracking-wider text-white">Chanuka<span class="text-brand-accent">.</span></a>
+                </div>
+                <div>
+                    <p class="text-gray-600 text-sm">&copy; 2026 Chanuka Nadeeshan. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./js/script.js"></script>
+</body>
+</html>
